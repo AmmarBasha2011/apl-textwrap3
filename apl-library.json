@@ -1,0 +1,20 @@
+{
+  "name": "textwrap3",
+  "package": "textwrap3",
+  "version": "1.0.0",
+  "title": "مكتبة textwrap3 — مكتبة textwrap3 للغة APL للغة APL",
+  "description": "مكتبة textwrap3 للغة APL. كلمات عربية للغة APL تلف حزمة textwrap3.",
+  "entry": "textwrap3_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "textwrap3"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "textwrap3"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-textwrap3"
+}
